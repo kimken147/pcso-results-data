@@ -1,4 +1,17 @@
 {
- "updated_at": "2026-11-30T13:45:08Z",
- "draws": []
+ "updated_at": "2026-12-01T06:21:48Z",
+ "draws": [
+  {
+   "game": "ez2",
+   "date": "2026-12-01",
+   "time": "14:00",
+   "numbers": [
+    "02",
+    "29"
+   ],
+   "source": "youtube:labas-ng-lotto",
+   "video": "ByEUjf-X5Oo",
+   "fetched_at": "2026-12-01T06:21:44Z"
+  }
+ ]
 }
