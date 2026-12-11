@@ -1,4 +1,18 @@
 {
- "updated_at": "2026-12-10T14:54:08Z",
- "draws": []
+ "updated_at": "2026-12-11T06:18:46Z",
+ "draws": [
+  {
+   "game": "swertres",
+   "date": "2026-12-11",
+   "time": "14:00",
+   "numbers": [
+    "3",
+    "7",
+    "1"
+   ],
+   "source": "youtube:labas-ng-lotto",
+   "video": "JP7UgDOfXKY",
+   "fetched_at": "2026-12-11T06:18:46Z"
+  }
+ ]
 }
