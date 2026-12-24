@@ -1,4 +1,30 @@
 {
- "updated_at": "2026-12-23T13:48:15Z",
- "draws": []
+ "updated_at": "2026-12-24T06:12:46Z",
+ "draws": [
+  {
+   "game": "ez2",
+   "date": "2026-12-24",
+   "time": "14:00",
+   "numbers": [
+    "28",
+    "20"
+   ],
+   "source": "youtube:labas-ng-lotto",
+   "video": "EB6-6H3PNqQ",
+   "fetched_at": "2026-12-24T06:12:42Z"
+  },
+  {
+   "game": "swertres",
+   "date": "2026-12-24",
+   "time": "14:00",
+   "numbers": [
+    "9",
+    "8",
+    "6"
+   ],
+   "source": "youtube:labas-ng-lotto",
+   "video": "EB6-6H3PNqQ",
+   "fetched_at": "2026-12-24T06:12:46Z"
+  }
+ ]
 }
